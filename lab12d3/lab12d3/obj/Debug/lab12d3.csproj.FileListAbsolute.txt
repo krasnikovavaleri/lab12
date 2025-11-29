@@ -1,0 +1,11 @@
+D:\Лєра\Навчання 3 курс\Крос\lab12\lab12d3\lab12d3\bin\Debug\lab12d3.exe.config
+D:\Лєра\Навчання 3 курс\Крос\lab12\lab12d3\lab12d3\bin\Debug\lab12d3.exe
+D:\Лєра\Навчання 3 курс\Крос\lab12\lab12d3\lab12d3\bin\Debug\lab12d3.pdb
+D:\Лєра\Навчання 3 курс\Крос\lab12\lab12d3\lab12d3\obj\Debug\lab12d3.csproj.AssemblyReference.cache
+D:\Лєра\Навчання 3 курс\Крос\lab12\lab12d3\lab12d3\obj\Debug\lab12d3.Form1.resources
+D:\Лєра\Навчання 3 курс\Крос\lab12\lab12d3\lab12d3\obj\Debug\lab12d3.Properties.Resources.resources
+D:\Лєра\Навчання 3 курс\Крос\lab12\lab12d3\lab12d3\obj\Debug\lab12d3.csproj.GenerateResource.cache
+D:\Лєра\Навчання 3 курс\Крос\lab12\lab12d3\lab12d3\obj\Debug\lab12d3.csproj.CoreCompileInputs.cache
+D:\Лєра\Навчання 3 курс\Крос\lab12\lab12d3\lab12d3\obj\Debug\lab12d3.exe
+D:\Лєра\Навчання 3 курс\Крос\lab12\lab12d3\lab12d3\obj\Debug\lab12d3.pdb
+D:\Лєра\Навчання 3 курс\Крос\lab12\lab12d3\lab12d3\obj\Debug\lab12d3.exe.config

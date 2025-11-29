@@ -1,0 +1,11 @@
+D:\Лєра\Навчання 3 курс\Крос\lab12\lab12d2\lab12d2\obj\Debug\lab12d2.csproj.AssemblyReference.cache
+D:\Лєра\Навчання 3 курс\Крос\lab12\lab12d2\lab12d2\obj\Debug\lab12d2.Form1.resources
+D:\Лєра\Навчання 3 курс\Крос\lab12\lab12d2\lab12d2\obj\Debug\lab12d2.Properties.Resources.resources
+D:\Лєра\Навчання 3 курс\Крос\lab12\lab12d2\lab12d2\obj\Debug\lab12d2.csproj.GenerateResource.cache
+D:\Лєра\Навчання 3 курс\Крос\lab12\lab12d2\lab12d2\obj\Debug\lab12d2.csproj.CoreCompileInputs.cache
+D:\Лєра\Навчання 3 курс\Крос\lab12\lab12d2\lab12d2\bin\Debug\lab12d2.exe.config
+D:\Лєра\Навчання 3 курс\Крос\lab12\lab12d2\lab12d2\bin\Debug\lab12d2.exe
+D:\Лєра\Навчання 3 курс\Крос\lab12\lab12d2\lab12d2\bin\Debug\lab12d2.pdb
+D:\Лєра\Навчання 3 курс\Крос\lab12\lab12d2\lab12d2\obj\Debug\lab12d2.exe
+D:\Лєра\Навчання 3 курс\Крос\lab12\lab12d2\lab12d2\obj\Debug\lab12d2.pdb
+D:\Лєра\Навчання 3 курс\Крос\lab12\lab12d2\lab12d2\obj\Debug\lab12d2.exe.config

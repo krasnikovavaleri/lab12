@@ -1,0 +1,90 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab12\\lab12d\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{698C6E27-740E-4591-A29E-B9A793076C05}|lab12\\lab12.csproj|d:\\\u043B\u0454\u0440\u0430\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u043A\u0440\u043E\u0441\\lab12\\lab12d\\lab12\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{698C6E27-740E-4591-A29E-B9A793076C05}|lab12\\lab12.csproj|solutionrelative:lab12\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{698C6E27-740E-4591-A29E-B9A793076C05}|lab12\\lab12.csproj|D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab12\\lab12d\\lab12\\draw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{698C6E27-740E-4591-A29E-B9A793076C05}|lab12\\lab12.csproj|solutionrelative:lab12\\draw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{698C6E27-740E-4591-A29E-B9A793076C05}|lab12\\lab12.csproj|D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab12\\lab12d\\lab12\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{698C6E27-740E-4591-A29E-B9A793076C05}|lab12\\lab12.csproj|solutionrelative:lab12\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{698C6E27-740E-4591-A29E-B9A793076C05}|lab12\\lab12.csproj|D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab12\\lab12d\\lab12\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{698C6E27-740E-4591-A29E-B9A793076C05}|lab12\\lab12.csproj|solutionrelative:lab12\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 308,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab12\\lab12d\\lab12\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "lab12\\Form1.Designer.cs",
+              "ToolTip": "D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab12\\lab12d\\lab12\\Form1.Designer.cs",
+              "RelativeToolTip": "lab12\\Form1.Designer.cs",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAQwNUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T11:17:21.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Draw.cs",
+              "DocumentMoniker": "D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab12\\lab12d\\lab12\\Draw.cs",
+              "RelativeDocumentMoniker": "lab12\\Draw.cs",
+              "ToolTip": "D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab12\\lab12d\\lab12\\Draw.cs",
+              "RelativeToolTip": "lab12\\Draw.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAswHQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:19:02.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab12\\lab12d\\lab12\\Form1.cs",
+              "RelativeDocumentMoniker": "lab12\\Form1.cs",
+              "ToolTip": "D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab12\\lab12d\\lab12\\Form1.cs",
+              "RelativeToolTip": "lab12\\Form1.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwCkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:11:22.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab12\\lab12d\\lab12\\Form1.cs",
+              "RelativeDocumentMoniker": "lab12\\Form1.cs",
+              "ToolTip": "D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab12\\lab12d\\lab12\\Form1.cs [Design]",
+              "RelativeToolTip": "lab12\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:07:23.691Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
